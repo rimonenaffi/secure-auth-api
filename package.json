@@ -1,0 +1,44 @@
+{
+  "name": "secure-auth-api",
+  "version": "1.0.0",
+  "description": "Production-style authentication API: JWT + refresh token rotation, TOTP 2FA, rate limiting, account lockout",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning node_modules/jest/bin/jest.js --runInBand",
+    "audit:deps": "npm audit --omit=dev"
+  },
+  "keywords": [
+    "auth",
+    "jwt",
+    "2fa",
+    "totp",
+    "security",
+    "express"
+  ],
+  "author": "Rimon",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "qrcode": "^1.5.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "supertest": "^7.3.2"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
